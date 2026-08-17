@@ -29,12 +29,14 @@
 
 <img align="right" width="300" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif">
 
-🎓 **Computer Science & Engineering Student**  
-🤖 Interested in **Artificial Intelligence & Machine Learning**  
-📊 Exploring **Data Science & Data Analytics**  
-🐍 Working with **Python and Machine Learning**  
-🚀 Building practical real-world projects  
-💡 Always learning and improving my technical skills  
+- 🎓 Computer Science & Engineering graduate from **Cambridge Institute of Technology, Bangalore** 
+- 💼 Currently an **AI Virtual Intern (ML & AI)** at **Infosys Springboard**
+- 🤖 Passionate about **Artificial Intelligence, Machine Learning & Data Analytics**
+- 💻 Having interest in software development.
+- 🐍 Comfortable working across the pipeline: data preprocessing → model training → deployment
+- 🚀 Selected for the **Udaan Apprenticeship Program**, developing industry-ready technical & professional skills
+- 🌱 Currently sharpening my skills in advanced ML techniques and applied data science
+- 📫 Reach me at **kalashreeb27@gmail.com**
 
 <br clear="right"/>
 
